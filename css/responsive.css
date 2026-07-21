@@ -1,0 +1,161 @@
+@media (max-width: 1060px) {
+    .site-header {
+        padding: 0 22px;
+    }
+
+    .nav-toggle {
+        display: inline-grid;
+        order: 3;
+    }
+
+    .main-nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        display: none;
+        border-top: 1px solid var(--line);
+        background: var(--white);
+        box-shadow: var(--shadow);
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .main-nav ul {
+        display: grid;
+        gap: 0;
+        padding: 10px 22px 18px;
+    }
+
+    .main-nav a {
+        display: block;
+        padding: 14px 0;
+    }
+
+    .main-nav a::after {
+        display: none;
+    }
+
+    .hero-grid,
+    .two-column,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 78px;
+    }
+
+    .profile-frame {
+        height: 540px;
+        min-height: 480px;
+        margin: 0 auto;
+    }
+
+    .skill-grid,
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .container,
+    footer {
+        width: min(100% - 30px, 1120px);
+    }
+
+    .site-header {
+        min-height: 76px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .logo-mark {
+        width: 25px;
+        height: 25px;
+    }
+
+    .hire-btn {
+        display: none;
+    }
+
+    .hero {
+        padding: 58px 0 0;
+    }
+
+    .decor-circle {
+        top: 118px;
+        left: 20px;
+        width: 30px;
+        height: 30px;
+    }
+
+    h1 {
+        font-size: clamp(42px, 12vw, 58px);
+    }
+
+    h2 {
+        font-size: clamp(31px, 9vw, 42px);
+    }
+
+    .hero p,
+    .section p {
+        font-size: 15px;
+    }
+
+    .buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .profile-frame {
+        width: 100%;
+        height: 430px;
+        min-height: 380px;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .skill-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 220px;
+    }
+
+    footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 430px) {
+    .site-header {
+        padding: 0 15px;
+    }
+
+    .nav-toggle,
+    .socials a,
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}

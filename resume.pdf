@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 410 >>
+stream
+BT
+/F1 24 Tf
+72 720 Td
+(Lokesh Chamakura) Tj
+/F1 14 Tf
+0 -34 Td
+(AI & ML Engineer) Tj
+0 -30 Td
+(Skills: Python, Machine Learning, Deep Learning, OpenCV, Generative AI,) Tj
+0 -20 Td
+(LangChain, OpenAI, Streamlit, SQL, Git, GitHub, Docker, FastAPI.) Tj
+0 -34 Td
+(Projects: AI Interview Assistant, ShadowFox Vision AI, Speech Generator,) Tj
+0 -20 Td
+(Face Recognition System, Object Detection, Medical Chatbot, Resume Analyzer.) Tj
+0 -34 Td
+(Replace this placeholder with your final resume PDF when ready.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+771
+%%EOF
